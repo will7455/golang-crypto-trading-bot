@@ -1,6 +1,6 @@
 module github.com/saniales/golang-crypto-trading-bot
 
-go 1.21
+go 1.25
 
 require (
 	github.com/adshao/go-binance/v2 v2.4.5
@@ -16,7 +16,7 @@ require (
 	github.com/shomali11/slacker v1.4.1
 	github.com/shopspring/decimal v1.3.1
 	github.com/sirupsen/logrus v1.9.3
-	github.com/slack-go/slack v0.12.3
+	github.com/slack-go/slack v0.23.1
 	github.com/spf13/cobra v1.8.0
 	github.com/thebotguys/golang-bittrex-api v0.0.0-20210125125813-27a8629619aa
 	github.com/toorop/go-bittrex v0.0.5
@@ -33,7 +33,7 @@ require (
 	github.com/franela/goreq v0.0.0-20171204163338-bcd34c9993f8 // indirect
 	github.com/google/go-cmp v0.6.0 // indirect
 	github.com/google/go-querystring v1.1.0 // indirect
-	github.com/gorilla/websocket v1.5.1 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jpillora/backoff v1.0.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
@@ -58,8 +58,7 @@ require (
 	github.com/ugorji/go/codec v1.2.12 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasthttp v1.51.0 // indirect
-	golang.org/x/crypto v0.17.0 // indirect
-	golang.org/x/net v0.19.0 // indirect
-	golang.org/x/sys v0.16.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
 	gopkg.in/beatgammit/turnpike.v2 v2.0.0-20170911161258-573f579df7ee // indirect
 )
